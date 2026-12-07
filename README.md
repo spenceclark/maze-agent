@@ -4,6 +4,9 @@ Three LLM (or baseline) agents explore a seeded maze under strict memory and
 communication budgets. See [spec.md](spec.md) for the full specification and
 [PLAN.md](PLAN.md) for build progress.
 
+Written up in two posts: [Maze Escape](https://spencerclark.dev/blog/maze-escape/), on whether the agents can help each other
+out, and [Back to School](https://spencerclark.dev/blog/back-to-school/), on fine-tuning Qwen3.5-4B to solve the mazes.
+
 ## Development
 
 ```bash
